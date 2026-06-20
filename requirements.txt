@@ -1,0 +1,26 @@
+# --- PyTorch (installer la version adaptée à votre système) ---
+# Voir https://pytorch.org pour CUDA si vous avez un GPU
+torch
+torchaudio
+
+# --- HuggingFace Transformers (Whisper + Flan-T5) ---
+transformers
+accelerate
+datasets
+sentencepiece
+
+# --- Audio ---
+soundfile
+sounddevice
+librosa
+numpy
+scipy
+
+# --- Orpheus TTS (modèle principal, Linux + GPU recommandé) ---
+# Si l'installation échoue sur Windows, le projet bascule sur SpeechT5
+orpheus-speech; platform_system != "Windows"
+
+# --- API FastAPI (optionnel) ---
+fastapi
+uvicorn[standard]
+python-multipart

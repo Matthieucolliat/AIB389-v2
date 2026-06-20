@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Modèles HuggingFace (téléchargés automatiquement)
+.cache/
+
+# Fichiers générés
+output/
+audio/recordings/*.wav
+audio/recordings/*.mp3
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
